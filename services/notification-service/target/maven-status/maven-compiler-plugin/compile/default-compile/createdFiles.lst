@@ -1,0 +1,6 @@
+ru\diploma\notifications\repository\NotificationRepository.class
+ru\diploma\notifications\model\Notification.class
+ru\diploma\notifications\controller\NotificationResource.class
+ru\diploma\notifications\dto\NotificationResponse.class
+ru\diploma\notifications\service\NotificationService.class
+ru\diploma\notifications\dto\CreateNotificationRequest.class

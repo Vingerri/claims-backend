@@ -1,0 +1,4 @@
+ru\diploma\gateway\client\ClaimsClient.class
+ru\diploma\gateway\client\NotificationsClient.class
+ru\diploma\gateway\controller\NotificationsGatewayResource.class
+ru\diploma\gateway\controller\ClaimsGatewayResource.class
