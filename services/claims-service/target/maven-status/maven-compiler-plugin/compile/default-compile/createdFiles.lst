@@ -1,0 +1,13 @@
+ru\diploma\claims\dto\UpdateStatusRequest.class
+ru\diploma\claims\model\Claim.class
+ru\diploma\claims\controller\ClaimResource.class
+ru\diploma\claims\dto\AssignmentRequest.class
+ru\diploma\claims\client\NotificationsClient.class
+ru\diploma\claims\model\ClaimCategory.class
+ru\diploma\claims\model\ClaimStatus.class
+ru\diploma\claims\repository\ClaimRepository.class
+ru\diploma\claims\dto\ClaimResponse.class
+ru\diploma\claims\service\ClaimService.class
+ru\diploma\claims\config\DemoData.class
+ru\diploma\claims\dto\CreateClaimRequest.class
+ru\diploma\claims\dto\UpdateClaimRequest.class

@@ -1,0 +1,13 @@
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\client\NotificationsClient.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\config\DemoData.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\controller\ClaimResource.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\dto\AssignmentRequest.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\dto\ClaimResponse.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\dto\CreateClaimRequest.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\dto\UpdateClaimRequest.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\dto\UpdateStatusRequest.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\model\Claim.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\model\ClaimCategory.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\model\ClaimStatus.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\repository\ClaimRepository.java
+C:\Users\V1nGeri\Downloads\claims-backend\services\claims-service\src\main\java\ru\diploma\claims\service\ClaimService.java
